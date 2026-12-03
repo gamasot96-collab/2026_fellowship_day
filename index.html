@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>청년회 성도 교제의 날 공연 안내</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans KR & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Noto Sans KR', 'Inter', sans-serif;
+            word-break: keep-all;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-800">
+
+    <!-- 상단 헤더 / 히어로 섹션 -->
+    <header class="bg-gradient-to-br from-indigo-600 via-blue-600 to-sky-500 text-white shadow-lg">
+        <div class="max-w-4xl mx-auto px-5 py-10 sm:py-14 text-center">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 backdrop-blur-sm text-xs sm:text-sm font-medium mb-4">
+                <i data-lucide="sparkles" class="w-4 h-4"></i>
+                <span>성도 교제의 날 청년회 공연 안내</span>
+            </div>
+            <h1 class="text-2xl sm:text-4xl font-black tracking-tight mb-3">
+                청년회 공연 안내
+            </h1>
+            <p class="text-indigo-100 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
+                아래에서 본인의 소속 팀과 연습 자료를 확인해 주세요.
+            </p>
+        </div>
+    </header>
+
+    <!-- 네비게이션 탭 (스티키) -->
+    <nav class="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-4xl mx-auto px-4 flex justify-around sm:justify-center sm:gap-8 text-sm font-semibold">
+            <a href="#overview" class="py-3.5 px-2 text-slate-600 hover:text-indigo-600 border-b-2 border-transparent hover:border-indigo-600 transition-colors flex items-center gap-1.5">
+                <i data-lucide="info" class="w-4 h-4"></i> 공연 개요
+            </a>
+            <a href="#teams" class="py-3.5 px-2 text-slate-600 hover:text-indigo-600 border-b-2 border-transparent hover:border-indigo-600 transition-colors flex items-center gap-1.5">
+                <i data-lucide="users" class="w-4 h-4"></i> 팀 편성 확인
+            </a>
+            <a href="#practice" class="py-3.5 px-2 text-slate-600 hover:text-indigo-600 border-b-2 border-transparent hover:border-indigo-600 transition-colors flex items-center gap-1.5">
+                <i data-lucide="music" class="w-4 h-4"></i> 연습 영상/음원
+            </a>
+            <a href="#schedule" class="py-3.5 px-2 text-slate-600 hover:text-indigo-600 border-b-2 border-transparent hover:border-indigo-600 transition-colors flex items-center gap-1.5">
+                <i data-lucide="calendar" class="w-4 h-4"></i> 연습 일정
+            </a>
+        </div>
+    </nav>
+
+    <!-- 메인 컨텐츠 -->
+    <main class="max-w-4xl mx-auto px-4 py-8 space-y-12">
+
+        <!-- 1. 공연 개요 섹션 -->
+        <section id="overview" class="scroll-mt-16">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold">1</span>
+                <h2 class="text-xl sm:text-2xl font-bold text-slate-900">공연 개요 및 순서</h2>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200/80 space-y-6">
+                <!-- 기본 정보 그리드 -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                        <div class="text-xs text-slate-500 font-medium mb-1 flex items-center gap-1">
+                            <i data-lucide="calendar-check" class="w-3.5 h-3.5 text-indigo-500"></i> 일시
+                        </div>
+                        <div class="font-bold text-slate-800">2026년 12월 19일 (주일)</div>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                        <div class="text-xs text-slate-500 font-medium mb-1 flex items-center gap-1">
+                            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-indigo-500"></i> 장소
+                        </div>
+                        <div class="font-bold text-slate-800">3층 대강당</div>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                        <div class="text-xs text-slate-500 font-medium mb-1 flex items-center gap-1">
+                            <i data-lucide="shirt" class="w-3.5 h-3.5 text-indigo-500"></i> 복장 컨셉
+                        </div>
+                        <div class="font-bold text-slate-800">원색 긴팔 상의 + 청바지(또는 검정 하의)</div>
+                    </div>
+                </div>
+
+                <!-- 무대 구성 타임라인 -->
+                <div>
+                    <h3 class="text-sm font-bold text-slate-500 uppercase tracking-wider mb-3">무대 진행 순서 (총 약 10분)</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3 p-3.5 rounded-xl bg-indigo-50/60 border border-indigo-100">
+                            <span class="px-2.5 py-1 rounded-md bg-indigo-600 text-white text-xs font-bold shrink-0 mt-0.5">Part 1</span>
+                            <div>
+                                <h4 class="font-bold text-slate-900">찬송가 메들리 (찬양팀 & 찬율팀)</h4>
+                                <p class="text-sm text-slate-600 mt-1">
+                                    찬양팀은 찬양대석에서, 찬율팀은 강대상 자리에서 공연을 시작합니다.<br>
+                                    <span class="text-xs text-indigo-600 font-medium">* 곡 구성: (찬102 주 예수보다 더 귀한 것은 없네) → (찬88 내 진정 사모하는) → (찬411 예수 사랑하심은) → (찬455 주 안에 있는 나에게) → (찬404 그 크신 하나님의 사랑)</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-3.5 rounded-xl bg-amber-50/70 border border-amber-200/70">
+                            <span class="px-2.5 py-1 rounded-md bg-amber-500 text-white text-xs font-bold shrink-0 mt-0.5">Part 2</span>
+                            <div>
+                                <h4 class="font-bold text-slate-900">엔딩 전체 합창 - '우리는 세상의 소금과 빛'</h4>
+                                <p class="text-sm text-slate-600 mt-1">
+                                    메들리가 끝난 직후 전 팀이 무대 중앙으로 모여 청년회 전체가 한마음으로 찬양하며 마무리합니다.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 팀 편성 확인 섹션 -->
+        <section id="teams" class="scroll-mt-16">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                <div class="flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold">2</span>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900">팀 편성 및 내 파트 찾기</h2>
+                </div>
+                
+                <!-- 이름 검색창 -->
+                <div class="relative w-full sm:w-64">
+                    <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                    <input type="text" id="memberSearch" placeholder="본인 이름을 검색해보세요..." 
+                        class="w-full pl-9 pr-4 py-2 text-sm bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all">
+                </div>
+            </div>
+
+            <!-- 팀 필터 버튼 -->
+            <div class="flex flex-wrap gap-2 mb-4" id="teamFilterButtons">
+                <button data-team="all" class="filter-btn active px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-indigo-600 text-white shadow-sm transition-all">
+                    전체 보기 (25명)
+                </button>
+                <button data-team="choir" class="filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition-all">
+                    찬양팀 (찬양대석)
+                </button>
+                <button data-team="dance" class="filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition-all">
+                    찬율팀 (강대상)
+                </button>
+            </div>
+
+            <!-- 검색 결과 안내 메시지 -->
+            <div id="searchResultMsg" class="hidden mb-4 p-3 rounded-xl bg-indigo-50 text-indigo-800 text-sm font-medium flex items-center justify-between">
+                <span id="searchResultText"></span>
+                <button onclick="resetSearch()" class="text-xs underline hover:text-indigo-950">초기화</button>
+            </div>
+
+            <!-- 팀 카드 리스트 (JS로 동적 렌더링) -->
+            <div id="teamsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- 자바스크립트에서 데이터를 바탕으로 채워집니다 -->
+            </div>
+        </section>
+
+        <!-- 3. 연습 영상 및 파트음 섹션 -->
+        <section id="practice" class="scroll-mt-16">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold">3</span>
+                <h2 class="text-xl sm:text-2xl font-bold text-slate-900">연습 영상 및 파트음 가이드</h2>
+            </div>
+
+            <div class="space-y-6">
+                <!-- 세션 1: 1~4곡 연습 영상 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200/80">
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xs font-bold text-rose-500 uppercase tracking-wider">MEDLEY VIDEOS (1~4곡)</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-0.5">찬송가 메들리 연습 영상</h3>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-600 text-xs font-semibold">MP4 영상</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <button type="button" onclick="openMediaModal('videos/song1.mp4', '1곡: 주 예수보다 더 귀한 것은 없네 (찬102장)', 'video')"
+                           class="group text-left flex items-center justify-between p-4 rounded-xl border border-slate-200 hover:border-indigo-400 hover:bg-indigo-50/40 transition-all">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <div class="w-10 h-10 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                                    <i data-lucide="play" class="w-5 h-5 fill-current"></i>
+                                </div>
+                                <div class="min-w-0">
+                                    <div class="font-bold text-slate-800 text-sm truncate">1곡 연습 영상</div>
+                                    <div class="text-xs text-slate-500 truncate">찬102 주 예수보다 더 귀한 것은 없네</div>
+                                </div>
+                            </div>
+                        </button>
+
+                        <button type="button" onclick="openMediaModal('videos/song2.mp4', '2곡: 내 진정 사모하는 (찬88장)', 'video')"
+                           class="group text-left flex items-center justify-between p-4 rounded-xl border border-slate-200 hover:border-indigo-400 hover:bg-indigo-50/40 transition-all">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <div class="w-10 h-10 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                                    <i data-lucide="play" class="w-5 h-5 fill-current"></i>
+                                </div>
+                                <div class="min-w-0">
+                                    <div class="font-bold text-slate-800 text-sm truncate">2곡 연습 영상</div>
+                                    <div class="text-xs text-slate-500 truncate">찬88 내 진정 사모하는</div>
+                                </div>
+                            </div>
+                        </button>
+
+                        <button type="button" onclick="openMediaModal('videos/song3.mp4', '3곡: 예수 사랑하심은 (찬411장)', 'video')"
+                           class="group text-left flex items-center justify-between p-4 rounded-xl border border-slate-200 hover:border-indigo-400 hover:bg-indigo-50/40 transition-all">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <div class="w-10 h-10 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                                    <i data-lucide="play" class="w-5 h-5 fill-current"></i>
+                                </div>
+                                <div class="min-w-0">
+                                    <div class="font-bold text-slate-800 text-sm truncate">3곡 연습 영상</div>
+                                    <div class="text-xs text-slate-500 truncate">찬411 예수 사랑하심은</div>
+                                </div>
+                            </div>
+                        </button>
+
+                        <button type="button" onclick="openMediaModal('videos/song4.mp4', '4곡: 찬455 주 안에 있는 나에게 + 찬404 그 크신 하나님의 사랑', 'video')"
+                           class="group text-left flex items-center justify-between p-4 rounded-xl border border-slate-200 hover:border-indigo-400 hover:bg-indigo-50/40 transition-all">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <div class="w-10 h-10 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                                    <i data-lucide="play" class="w-5 h-5 fill-current"></i>
+                                </div>
+                                <div class="min-w-0">
+                                    <div class="font-bold text-slate-800 text-sm truncate">4곡 연습 영상</div>
+                                    <div class="text-xs text-slate-500 truncate">찬455 주 안에 있는 나에게 + 찬404 그 크신 하나님의 사랑</div>
+                                </div>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 세션 2: 메들리 소프라노, 알토, 테너 파트음 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200/80">
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider">MEDLEY VOCAL PARTS</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-0.5">찬송가 메들리 파트별 연습 음원</h3>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-600 text-xs font-semibold">MP4 파일</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <button type="button" onclick="openMediaModal('videos/medley_soprano.mp4', '메들리 소프라노 (Soprano) 파트음', 'video')"
+                           class="group text-left flex items-center gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-pink-400 hover:bg-pink-50/50 transition-all">
+                            <div class="w-10 h-10 rounded-lg bg-pink-500 text-white flex items-center justify-center font-bold text-xs shrink-0 group-hover:scale-105 transition-transform">
+                                SOP
+                            </div>
+                            <div class="min-w-0">
+                                <div class="font-bold text-slate-900 text-sm truncate">메들리 소프라노</div>
+                                <div class="text-xs text-slate-500 truncate">Soprano 가이드</div>
+                            </div>
+                        </button>
+
+                        <button type="button" onclick="openMediaModal('videos/medley_alto.mp4', '메들리 알토 (Alto) 파트음', 'video')"
+                           class="group text-left flex items-center gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-amber-400 hover:bg-amber-50/50 transition-all">
+                            <div class="w-10 h-10 rounded-lg bg-amber-500 text-white flex items-center justify-center font-bold text-xs shrink-0 group-hover:scale-105 transition-transform">
+                                ALT
+                            </div>
+                            <div class="min-w-0">
+                                <div class="font-bold text-slate-900 text-sm truncate">메들리 알토</div>
+                                <div class="text-xs text-slate-500 truncate">Alto 가이드</div>
+                            </div>
+                        </button>
+
+                        <button type="button" onclick="openMediaModal('videos/medley_tenor.mp4', '메들리 테너 (Tenor) 파트음', 'video')"
+                           class="group text-left flex items-center gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-sky-400 hover:bg-sky-50/50 transition-all">
+                            <div class="w-10 h-10 rounded-lg bg-sky-500 text-white flex items-center justify-center font-bold text-xs shrink-0 group-hover:scale-105 transition-transform">
+                                TEN
+                            </div>
+                            <div class="min-w-0">
+                                <div class="font-bold text-slate-900 text-sm truncate">메들리 테너</div>
+                                <div class="text-xs text-slate-500 truncate">Tenor 가이드</div>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 세션 3: 엔딩 전체 합창곡 (형제 파트 / 자매 파트 - .m4a 녹음 파일) -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200/80">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">FINALE CHOIR</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-0.5">엔딩 전체 합창곡 - '우리는 세상의 소금과 빛'</h3>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 text-xs font-semibold self-start sm:self-auto">M4A 녹음 & MP4 영상</span>
+                    </div>
+
+                    <p class="text-sm text-slate-600 mb-4">
+                        메들리 후 전원이 함께 부르는 엔딩 곡입니다. 본인의 파트 녹음 파일과 무대 예시 영상을 확인해 주세요.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <button type="button" onclick="openMediaModal('videos/ending_brothers.m4a', '엔딩 합창곡 - 형제 파트 (우리는 세상의 소금과 빛)', 'audio')"
+                           class="group text-left flex items-center gap-3.5 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-sky-400 hover:bg-sky-50/50 transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-sky-600 text-white flex items-center justify-center font-bold text-xs shrink-0 group-hover:scale-105 transition-transform">
+                                <i data-lucide="mic" class="w-5 h-5"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <div class="font-bold text-slate-900 text-base truncate">형제 파트 (b)</div>
+                                <div class="text-xs text-slate-500 truncate">남성 파트 연습 녹음 (.m4a)</div>
+                            </div>
+                        </button>
+
+                        <button type="button" onclick="openMediaModal('videos/ending_sisters.m4a', '엔딩 합창곡 - 자매 파트 (우리는 세상의 소금과 빛)', 'audio')"
+                           class="group text-left flex items-center gap-3.5 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-pink-400 hover:bg-pink-50/50 transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-pink-500 text-white flex items-center justify-center font-bold text-xs shrink-0 group-hover:scale-105 transition-transform">
+                                <i data-lucide="mic" class="w-5 h-5"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <div class="font-bold text-slate-900 text-base truncate">자매 파트 (s)</div>
+                                <div class="text-xs text-slate-500 truncate">여성 파트 연습 녹음 (.m4a)</div>
+                            </div>
+                        </button>
+
+                        <button type="button" onclick="openMediaModal('videos/ending_example.mp4', '엔딩 합창곡 - 무대 예시 영상 (우리는 세상의 소금과 빛)', 'video')"
+                           class="group text-left flex items-center gap-3.5 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-amber-400 hover:bg-amber-50/50 transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-amber-500 text-white flex items-center justify-center font-bold text-xs shrink-0 group-hover:scale-105 transition-transform">
+                                <i data-lucide="video" class="w-5 h-5"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <div class="font-bold text-slate-900 text-base truncate">무대 예시 영상</div>
+                                <div class="text-xs text-slate-500 truncate">전체 합창 참고 영상 (.mp4)</div>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 연습 일정 및 공지사항 -->
+        <section id="schedule" class="scroll-mt-16">
+            <div class="flex items-center gap-2 mb-4">
+                <span class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold">4</span>
+                <h2 class="text-xl sm:text-2xl font-bold text-slate-900">전체 연습 일정 및 당부 말씀</h2>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200/80 space-y-6">
+                <!-- 일정 테이블 -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="border-b border-slate-200 text-xs font-bold text-slate-500 uppercase">
+                                <th class="py-3 px-4">구분</th>
+                                <th class="py-3 px-4">일시</th>
+                                <th class="py-3 px-4">장소</th>
+                                <th class="py-3 px-4">비고</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-sm">
+                            <tr class="hover:bg-slate-50/80">
+                                <td class="py-3.5 px-4 font-bold text-indigo-600">1차 공식 연습</td>
+                                <td class="py-3.5 px-4 font-medium">12.5.(토) 청년회 교제 시간</td>
+                                <td class="py-3.5 px-4 text-slate-600">2층 중강당</td>
+                                <td class="py-3.5 px-4">전체 공식 일정</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50/80">
+                                <td class="py-3.5 px-4 font-bold text-indigo-600">2차 공식 연습</td>
+                                <td class="py-3.5 px-4 font-medium">12.12.(토) 청년회 교제 시간</td>
+                                <td class="py-3.5 px-4 text-slate-600">2층 중강당</td>
+                                <td class="py-3.5 px-4">전체 공식 일정</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50/80 bg-amber-50/40">
+                                <td class="py-3.5 px-4 font-bold text-amber-600">3차 공식 연습</td>
+                                <td class="py-3.5 px-4 font-medium">12.13.(주일) 모임 끝나고 오후 4시</td>
+                                <td class="py-3.5 px-4 text-slate-600">3층 대강당</td>
+                                <td class="py-3.5 px-4 font-semibold text-slate-800">전체 공식 일정</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 안내 유의사항 -->
+                <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/70 space-y-2 text-sm text-slate-600">
+                    <div class="font-bold text-slate-800 flex items-center gap-1.5">
+                        <i data-lucide="bell-ring" class="w-4 h-4 text-indigo-600"></i> 꼭 확인해 주세요!
+                    </div>
+                    <ul class="list-disc list-inside space-y-1 text-xs sm:text-sm leading-relaxed">
+                        <li><strong>위 일정은 공식 일정이며, 연습 진행 상황에 따라 필요시 평일에 추가로 더 모일 수 있습니다.</strong></li>
+                        <li>모임 시간 전까지 <strong>연습 영상과 파트별 음원</strong>을 미리 꼭 듣고 익혀와 주세요.</li>
+                        <li>불가피하게 연습에 불참할 경우, 최소 하루 전까지 각 팀장님에게 미리 알려주세요.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 미디어(MP4 영상 / M4A 오디오) 팝업 모달 플레이어 -->
+    <div id="mediaModal" class="fixed inset-0 z-50 hidden bg-slate-900/80 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeMediaModal(event)">
+        <div class="bg-white rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl border border-slate-200" onclick="event.stopPropagation()">
+            <!-- 모달 헤더 -->
+            <div class="flex items-center justify-between px-5 py-3.5 border-b border-slate-100 bg-slate-50">
+                <div class="flex items-center gap-2 min-w-0">
+                    <span id="modalBadge" class="px-2 py-0.5 rounded text-xs font-bold bg-indigo-100 text-indigo-700 shrink-0">재생 중</span>
+                    <h3 id="modalTitle" class="font-bold text-slate-900 text-sm sm:text-base truncate">연습 자료 제목</h3>
+                </div>
+                <button type="button" onclick="closeMediaModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 transition-colors">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- 비디오 플레이어 영역 (MP4용) -->
+            <div id="videoWrapper" class="bg-black flex items-center justify-center">
+                <video id="modalVideoPlayer" class="w-full max-h-[65vh]" controls playsinline controlsList="nodownload">
+                    브라우저가 동영상 재생을 지원하지 않습니다.
+                </video>
+            </div>
+
+            <!-- 오디오 플레이어 영역 (M4A 녹음 파일용) -->
+            <div id="audioWrapper" class="hidden bg-gradient-to-br from-slate-50 to-indigo-50/60 p-8 flex flex-col items-center justify-center text-center space-y-5">
+                <div class="w-16 h-16 rounded-2xl bg-indigo-600 text-white flex items-center justify-center shadow-md">
+                    <i data-lucide="headphones" class="w-8 h-8"></i>
+                </div>
+                <div>
+                    <p id="audioSubTitle" class="text-sm font-bold text-slate-800">파트 녹음 파일 (.m4a)</p>
+                    <p class="text-xs text-slate-500 mt-1">아래 재생 바에서 구간 이동 및 배속 조절이 가능합니다.</p>
+                </div>
+                <audio id="modalAudioPlayer" class="w-full max-w-md" controls controlsList="nodownload">
+                    브라우저가 오디오 재생을 지원하지 않습니다.
+                </audio>
+            </div>
+
+            <!-- 하단 배속 컨트롤 바 -->
+            <div class="px-5 py-3 bg-slate-50 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span class="text-slate-500 font-medium">연습 배속 조절:</span>
+                <div class="flex items-center gap-1.5">
+                    <button type="button" onclick="setPlaybackRate(0.75)" class="rate-btn px-2.5 py-1 rounded-md bg-white border border-slate-200 hover:bg-indigo-50 font-semibold text-slate-700">0.75x (느리게)</button>
+                    <button type="button" onclick="setPlaybackRate(1.0)" class="rate-btn px-2.5 py-1 rounded-md bg-indigo-600 text-white font-semibold">1.0x (기본)</button>
+                    <button type="button" onclick="setPlaybackRate(1.25)" class="rate-btn px-2.5 py-1 rounded-md bg-white border border-slate-200 hover:bg-indigo-50 font-semibold text-slate-700">1.25x</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 토스트 알림창 (alert 대체) -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-slate-800 text-white px-4 py-2.5 rounded-xl shadow-lg text-sm font-medium opacity-0 pointer-events-none transition-opacity duration-300 flex items-center gap-2">
+        <i data-lucide="info" class="w-4 h-4 text-indigo-400"></i>
+        <span id="toastMessage">알림 메시지</span>
+    </div>
+
+    <!-- 데이터 및 인터랙션 스크립트 -->
+    <script>
+        // 팀 데이터 (팀장 최상단 -> b 파트 이름 가나다순 -> s 파트 이름 가나다순)
+        const teamsData = [
+            {
+                id: 'choir',
+                name: '찬양팀',
+                location: '찬양대석에서 공연 진행',
+                badgeColor: 'bg-blue-100 text-blue-700',
+                members: [
+                    { name: '성호진', role: '팀장', part: 'b' },
+                    { name: '공영배', role: '팀원', part: 'b' },
+                    { name: '김시한', role: '팀원', part: 'b' },
+                    { name: '박성현', role: '팀원', part: 'b' },
+                    { name: '이형준', role: '팀원', part: 'b' },
+                    { name: '강지민', role: '팀원', part: 's' },
+                    { name: '윤수인', role: '팀원', part: 's' },
+                    { name: '전영인', role: '팀원', part: 's' },
+                    { name: '최하늘', role: '팀원', part: 's' },
+                    { name: '황희연', role: '팀원', part: 's' }
+                ]
+            },
+            {
+                id: 'dance',
+                name: '찬율팀',
+                location: '강대상 자리에서 공연 진행',
+                badgeColor: 'bg-emerald-100 text-emerald-700',
+                members: [
+                    { name: '김두현', role: '총괄 및 팀장', part: 'b' },
+                    { name: '김태헌', role: '팀원', part: 'b' },
+                    { name: '노도훈', role: '팀원', part: 'b' },
+                    { name: '문현하', role: '팀원', part: 'b' },
+                    { name: '송영인', role: '팀원', part: 'b' },
+                    { name: '신재우', role: '팀원', part: 'b' },
+                    { name: '이도원', role: '팀원', part: 'b' },
+                    { name: '전영찬', role: '팀원', part: 'b' },
+                    { name: '최일윤', role: '팀원', part: 'b' },
+                    { name: '박정원', role: '팀원', part: 's' },
+                    { name: '송연주', role: '팀원', part: 's' },
+                    { name: '심민서', role: '팀원', part: 's' },
+                    { name: '이여원', role: '팀원', part: 's' },
+                    { name: '이해수', role: '팀원', part: 's' },
+                    { name: '최은비', role: '팀원', part: 's' }
+                ]
+            }
+        ];
+
+        let currentFilter = 'all';
+        let currentSearch = '';
+        let activeMediaElement = null;
+
+        // 미디어(MP4 영상 / M4A 오디오) 팝업 모달 열기
+        function openMediaModal(fileSrc, title, type = 'video') {
+            const modal = document.getElementById('mediaModal');
+            const videoWrapper = document.getElementById('videoWrapper');
+            const audioWrapper = document.getElementById('audioWrapper');
+            const videoPlayer = document.getElementById('modalVideoPlayer');
+            const audioPlayer = document.getElementById('modalAudioPlayer');
+            const modalTitle = document.getElementById('modalTitle');
+            const modalBadge = document.getElementById('modalBadge');
+            const audioSubTitle = document.getElementById('audioSubTitle');
+
+            modalTitle.textContent = title;
+
+            // 기존 재생 정지 및 초기화
+            videoPlayer.pause();
+            videoPlayer.removeAttribute('src');
+            audioPlayer.pause();
+            audioPlayer.removeAttribute('src');
+
+            if (type === 'audio') {
+                videoWrapper.classList.add('hidden');
+                audioWrapper.classList.remove('hidden');
+                modalBadge.textContent = '음원 재생';
+                audioSubTitle.textContent = title;
+
+                audioPlayer.src = fileSrc;
+                activeMediaElement = audioPlayer;
+                setPlaybackRate(1.0);
+                modal.classList.remove('hidden');
+                audioPlayer.play().catch(() => {});
+            } else {
+                audioWrapper.classList.add('hidden');
+                videoWrapper.classList.remove('hidden');
+                modalBadge.textContent = '영상 재생';
+
+                videoPlayer.src = fileSrc;
+                activeMediaElement = videoPlayer;
+                setPlaybackRate(1.0);
+                modal.classList.remove('hidden');
+                videoPlayer.play().catch(() => {});
+            }
+        }
+
+        // 미디어 팝업 모달 닫기
+        function closeMediaModal() {
+            const modal = document.getElementById('mediaModal');
+            const videoPlayer = document.getElementById('modalVideoPlayer');
+            const audioPlayer = document.getElementById('modalAudioPlayer');
+
+            videoPlayer.pause();
+            videoPlayer.removeAttribute('src');
+            videoPlayer.load();
+
+            audioPlayer.pause();
+            audioPlayer.removeAttribute('src');
+            audioPlayer.load();
+
+            activeMediaElement = null;
+            modal.classList.add('hidden');
+        }
+
+        // 배속 조절 함수 (영상/오디오 공통 적용)
+        function setPlaybackRate(rate) {
+            if (activeMediaElement) {
+                activeMediaElement.playbackRate = rate;
+            }
+            document.querySelectorAll('.rate-btn').forEach(btn => {
+                if (btn.textContent.startsWith(rate + 'x')) {
+                    btn.classList.remove('bg-white', 'border', 'border-slate-200', 'text-slate-700');
+                    btn.classList.add('bg-indigo-600', 'text-white');
+                } else {
+                    btn.classList.remove('bg-indigo-600', 'text-white');
+                    btn.classList.add('bg-white', 'border', 'border-slate-200', 'text-slate-700');
+                }
+            });
+        }
+
+        // ESC 키로 모달 닫기
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeMediaModal();
+        });
+
+        // 팀 카드 렌더링 함수
+        function renderTeams() {
+            const container = document.getElementById('teamsContainer');
+            const resultMsg = document.getElementById('searchResultMsg');
+            const resultText = document.getElementById('searchResultText');
+            container.innerHTML = '';
+
+            let matchedCount = 0;
+
+            teamsData.forEach(team => {
+                if (currentFilter !== 'all' && team.id !== currentFilter) return;
+
+                const matchingMembers = team.members.filter(m => 
+                    m.name.includes(currentSearch.trim())
+                );
+
+                if (currentSearch.trim() !== '' && matchingMembers.length === 0) {
+                    return;
+                }
+
+                matchedCount += matchingMembers.length;
+
+                const card = document.createElement('div');
+                card.className = 'bg-white rounded-2xl p-5 shadow-sm border border-slate-200/80 flex flex-col justify-between transition-all hover:shadow-md';
+
+                const membersHtml = team.members.map(member => {
+                    const isHighlighted = currentSearch.trim() !== '' && member.name.includes(currentSearch.trim());
+                    const isLeader = member.role !== '팀원';
+                    
+                    const highlightClass = isHighlighted 
+                        ? 'bg-indigo-600 text-white ring-2 ring-indigo-300 font-bold' 
+                        : 'bg-slate-50 text-slate-700 border border-slate-200/70';
+                    
+                    const partBadgeClass = isHighlighted
+                        ? 'bg-indigo-500 text-indigo-100'
+                        : (member.part === 'b' ? 'bg-sky-50 text-sky-700 border border-sky-200' : 'bg-pink-50 text-pink-700 border border-pink-200');
+
+                    return `
+                        <div class="flex items-center justify-between px-3 py-2 rounded-xl text-sm ${highlightClass} transition-all">
+                            <div class="flex items-center gap-1.5">
+                                <span class="font-medium">${member.name}</span>
+                                ${isLeader ? `<span class="text-[10px] px-1.5 py-0.5 rounded font-bold ${isHighlighted ? 'bg-amber-400 text-slate-900' : 'bg-indigo-100 text-indigo-700'}">${member.role}</span>` : ''}
+                            </div>
+                            <span class="text-xs px-2 py-0.5 rounded-md font-bold uppercase ${partBadgeClass}">
+                                ${member.part}
+                            </span>
+                        </div>
+                    `;
+                }).join('');
+
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold ${team.badgeColor}">
+                                ${team.name}
+                            </span>
+                            <span class="text-xs text-slate-400 font-medium">총 ${team.members.length}명</span>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 mb-4 pb-3 border-b border-slate-100">
+                            ${team.location}
+                        </h3>
+                        <div class="space-y-2">
+                            ${membersHtml}
+                        </div>
+                    </div>
+                `;
+
+                container.appendChild(card);
+            });
+
+            if (currentSearch.trim() !== '') {
+                resultMsg.classList.remove('hidden');
+                if (matchedCount > 0) {
+                    resultText.textContent = `'${currentSearch}' 검색 결과: 총 ${matchedCount}명이 확인되었습니다.`;
+                } else {
+                    resultText.textContent = `'${currentSearch}'에 해당하는 청년을 찾을 수 없습니다.`;
+                    container.innerHTML = `
+                        <div class="col-span-full py-10 text-center text-slate-400 bg-white rounded-2xl border border-dashed border-slate-300">
+                            검색된 이름이 없습니다. 오타가 있는지 확인해 주세요!
+                        </div>
+                    `;
+                }
+            } else {
+                resultMsg.classList.add('hidden');
+            }
+        }
+
+        // 필터 버튼 클릭 이벤트
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+                });
+                e.target.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+                e.target.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+
+                currentFilter = e.target.getAttribute('data-team');
+                renderTeams();
+            });
+        });
+
+        // 이름 검색 입력 이벤트
+        document.getElementById('memberSearch').addEventListener('input', (e) => {
+            currentSearch = e.target.value;
+            if (currentSearch.trim() !== '' && currentFilter !== 'all') {
+                document.querySelector('[data-team="all"]').click();
+            } else {
+                renderTeams();
+            }
+        });
+
+        // 검색 초기화
+        function resetSearch() {
+            document.getElementById('memberSearch').value = '';
+            currentSearch = '';
+            renderTeams();
+        }
+
+        // 토스트 알림 함수
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMessage').textContent = msg;
+            toast.classList.remove('opacity-0');
+            setTimeout(() => {
+                toast.classList.add('opacity-0');
+            }, 3000);
+        }
+
+        // 초기 실행
+        window.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            renderTeams();
+        });
+    </script>
+</body>
+</html>
