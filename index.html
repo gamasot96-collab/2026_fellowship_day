@@ -311,7 +311,7 @@
                                 <i data-lucide="mic" class="w-5 h-5"></i>
                             </div>
                             <div class="min-w-0">
-                                <div class="font-bold text-slate-900 text-base truncate">형제 파트 (b)</div>
+                                <div class="font-bold text-slate-900 text-base truncate">형제 파트</div>
                                 <div class="text-xs text-slate-500 truncate">남성 파트 연습 녹음 (.m4a)</div>
                             </div>
                         </button>
@@ -322,7 +322,7 @@
                                 <i data-lucide="mic" class="w-5 h-5"></i>
                             </div>
                             <div class="min-w-0">
-                                <div class="font-bold text-slate-900 text-base truncate">자매 파트 (s)</div>
+                                <div class="font-bold text-slate-900 text-base truncate">자매 파트</div>
                                 <div class="text-xs text-slate-500 truncate">여성 파트 연습 녹음 (.m4a)</div>
                             </div>
                         </button>
@@ -463,16 +463,16 @@
                 location: '찬양대석에서 공연 진행',
                 badgeColor: 'bg-blue-100 text-blue-700',
                 members: [
-                    { name: '성호진', role: '팀장', part: 'b' },
-                    { name: '공영배', role: '팀원', part: 'b' },
-                    { name: '김시한', role: '팀원', part: 'b' },
-                    { name: '박성현', role: '팀원', part: 'b' },
-                    { name: '이형준', role: '팀원', part: 'b' },
-                    { name: '강지민', role: '팀원', part: 's' },
-                    { name: '윤수인', role: '팀원', part: 's' },
-                    { name: '전영인', role: '팀원', part: 's' },
-                    { name: '최하늘', role: '팀원', part: 's' },
-                    { name: '황희연', role: '팀원', part: 's' }
+                    { name: '성호진', role: '팀장', part: '테너' },
+                    { name: '공영배', role: '팀원', part: '테너' },
+                    { name: '김시한', role: '팀원', part: '테너' },
+                    { name: '박성현', role: '팀원', part: '테너' },
+                    { name: '이형준', role: '팀원', part: '테너' },
+                    { name: '강지민', role: '팀원', part: '소프라노' },
+                    { name: '윤수인', role: '팀원', part: '알토' },
+                    { name: '전영인', role: '팀원', part: '알토' },
+                    { name: '최하늘', role: '팀원', part: '알토' },
+                    { name: '황희연', role: '팀원', part: '소프라노' }
                 ]
             },
             {
@@ -481,21 +481,21 @@
                 location: '강대상 자리에서 공연 진행',
                 badgeColor: 'bg-emerald-100 text-emerald-700',
                 members: [
-                    { name: '김두현', role: '총괄 및 팀장', part: 'b' },
-                    { name: '김태헌', role: '팀원', part: 'b' },
-                    { name: '노도훈', role: '팀원', part: 'b' },
-                    { name: '문현하', role: '팀원', part: 'b' },
-                    { name: '송영인', role: '팀원', part: 'b' },
-                    { name: '신재우', role: '팀원', part: 'b' },
-                    { name: '이도원', role: '팀원', part: 'b' },
-                    { name: '전영찬', role: '팀원', part: 'b' },
-                    { name: '최일윤', role: '팀원', part: 'b' },
-                    { name: '박정원', role: '팀원', part: 's' },
-                    { name: '송연주', role: '팀원', part: 's' },
-                    { name: '심민서', role: '팀원', part: 's' },
-                    { name: '이여원', role: '팀원', part: 's' },
-                    { name: '이해수', role: '팀원', part: 's' },
-                    { name: '최은비', role: '팀원', part: 's' }
+                    { name: '김두현', role: '총괄 및 팀장', part: '찬율팀' },
+                    { name: '김태헌', role: '팀원', part: '찬율팀' },
+                    { name: '노도훈', role: '팀원', part: '찬율팀' },
+                    { name: '문현하', role: '팀원', part: '찬율팀' },
+                    { name: '송영인', role: '팀원', part: '찬율팀' },
+                    { name: '신재우', role: '팀원', part: '찬율팀' },
+                    { name: '이도원', role: '팀원', part: '찬율팀' },
+                    { name: '전영찬', role: '팀원', part: '찬율팀' },
+                    { name: '최일윤', role: '팀원', part: '찬율팀' },
+                    { name: '박정원', role: '팀원', part: '찬율팀' },
+                    { name: '송연주', role: '팀원', part: '찬율팀' },
+                    { name: '심민서', role: '팀원', part: '찬율팀' },
+                    { name: '이여원', role: '팀원', part: '찬율팀' },
+                    { name: '이해수', role: '팀원', part: '찬율팀' },
+                    { name: '최은비', role: '팀원', part: '찬율팀' }
                 ]
             }
         ];
@@ -619,9 +619,18 @@
                         ? 'bg-indigo-600 text-white ring-2 ring-indigo-300 font-bold' 
                         : 'bg-slate-50 text-slate-700 border border-slate-200/70';
                     
+                    let defaultBadgeColor = 'bg-pink-50 text-pink-700 border border-pink-200';
+                    if (member.part === 'b' || member.part === '테너') {
+                        defaultBadgeColor = 'bg-sky-50 text-sky-700 border border-sky-200';
+                    } else if (member.part === '알토') {
+                        defaultBadgeColor = 'bg-amber-50 text-amber-700 border border-amber-200';
+                    } else if (member.part === '찬율팀') {
+                        defaultBadgeColor = 'bg-emerald-50 text-emerald-700 border border-emerald-200';
+                    }
+
                     const partBadgeClass = isHighlighted
                         ? 'bg-indigo-500 text-indigo-100'
-                        : (member.part === 'b' ? 'bg-sky-50 text-sky-700 border border-sky-200' : 'bg-pink-50 text-pink-700 border border-pink-200');
+                        : defaultBadgeColor;
 
                     return `
                         <div class="flex items-center justify-between px-3 py-2 rounded-xl text-sm ${highlightClass} transition-all">
